@@ -1,0 +1,4 @@
+-e .DS_Store
+*.swp
+*~
+.env
