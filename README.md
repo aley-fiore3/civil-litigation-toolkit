@@ -47,6 +47,13 @@ For operations consulting and AI-powered workflow automation: [Fiore3 Consulting
 
 If you've been through litigation and have organizational strategies that helped, PRs are welcome. Keep everything general — no case-specific details, no legal advice, no jurisdiction-specific guidance.
 
+## Related Work
+
+Part of a set of open-source FDE tools:
+- [Event Data Tools](https://github.com/aley-fiore3/event-data-tools) — Python scripts for cleaning, migrating, and reconciling event data
+- [Fiore3 Automation Demos](https://github.com/aley-fiore3/fiore3-automation-demos) — Working automation demos for business operations
+- [Claude Prompt Library](https://github.com/aley-fiore3/claude-prompt-library) — Prompts and techniques for deploying Claude in client workflows
+
 ## License
 
 MIT — use, share, adapt. If this helps one person feel less overwhelmed in a lawsuit, it's done its job.
